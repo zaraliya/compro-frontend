@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Setiawan Garage — Showroom Kendaraan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Serif:opsz,wght@8..144,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-badge">SG</div>
+      <span class="brand-name">SETIAWAN GARAGE</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#katalog" class="nav-link active">Katalog</a>
+      <a href="#rekomendasi" class="nav-link">Rekomendasi</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="btn btn-secondary open-auth-modal">Masuk</button>
+      <button class="btn btn-primary open-auth-modal">Daftar</button>
+    </div>
+  </header>
+
+  <!-- Hero Showcase Carousel -->
+  <section class="hero">
+    <div class="hero-header">
+      <span class="hero-subtitle">SETIAWAN GARAGE &nbsp;/&nbsp; STOK MOTOR</span>
+      <h1 class="hero-title" id="hero-title">YAMAHA R15 V3</h1>
+    </div>
+
+    <div class="carousel-wrapper">
+      <img id="prev-img" src="assets/ninja.png" alt="Motor Sebelumnya" class="carousel-side-img" />
+
+      <button id="prev-btn" class="carousel-arrow" aria-label="Sebelumnya">‹</button>
+
+      <div class="carousel-main">
+        <img id="main-img" src="assets/r15.png" alt="Yamaha R15 V3" class="carousel-main-img" />
+        <div class="carousel-shadow"></div>
+      </div>
+
+      <div class="carousel-right-control">
+        <span id="carousel-counter" class="carousel-counter">01 / 03</span>
+        <button id="next-btn" class="carousel-arrow" aria-label="Selanjutnya">›</button>
+      </div>
+
+      <img id="next-img" src="assets/nmax.png" alt="Motor Selanjutnya" class="carousel-side-img" />
+    </div>
+
+    <!-- Spesifikasi Singkat -->
+    <div class="hero-specs-bar">
+      <div class="specs-grid">
+        <div class="spec-item">
+          <span class="spec-label">TAHUN</span>
+          <span class="spec-value" id="spec-year">2020</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">ODOMETER</span>
+          <span class="spec-value" id="spec-odometer">15.000 km</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">MESIN</span>
+          <span class="spec-value" id="spec-engine">155 cc</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">TRANSMISI</span>
+          <span class="spec-value" id="spec-transmission">Manual</span>
+        </div>
+        <div class="spec-item no-border">
+          <span class="spec-label">HARGA</span>
+          <span class="spec-value" id="spec-price">Rp 21.800.000</span>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-detail open-auth-modal">Lihat detail &nbsp;↗</button>
+    </div>
+
+    <p class="hero-disclaimer">Foto unit hanya untuk ilustrasi.</p>
+  </section>
+
+  <!-- Katalog Motor -->
+  <section id="katalog" class="catalog-section">
+    <div class="catalog-header">
+      <div>
+        <span class="section-tag">02 &nbsp;/&nbsp; STOK SHOWROOM</span>
+        <h2 class="section-title">Katalog Motor</h2>
+        <p class="section-desc">Jelajahi motor sport dan matik yang tersedia di Setiawan Garage.</p>
+      </div>
+      <div class="unit-badge" id="unit-count">3 UNIT TERSEDIA</div>
+    </div>
+
+    <div class="catalog-controls">
+      <div class="filter-group" id="filter-buttons">
+        <button class="filter-btn active" data-filter="Semua unit">Semua unit</button>
+        <button class="filter-btn" data-filter="Sport">Sport</button>
+        <button class="filter-btn" data-filter="Matik">Matik</button>
+      </div>
+
+      <button class="btn btn-secondary">Urutkan: Terbaru &nbsp;▾</button>
+    </div>
+
+    <div class="catalog-grid" id="catalog-grid"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="brand">
+      <div class="brand-badge">SG</div>
+      <span class="brand-name">SETIAWAN GARAGE</span>
+    </div>
+    <div class="footer-copy">© Setiawan Garage</div>
+  </footer>
+
+  <!-- Pop-up Modal Masuk / Daftar -->
+  <div id="auth-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span class="section-tag">BOOKING MOTOR</span>
+        <h3 class="modal-title">Masuk untuk booking</h3>
+        <p class="modal-desc">
+          Masuk atau buat akun untuk booking motor pilihanmu. Kamu tetap bisa lihat katalog dan detail motor tanpa akun.
+        </p>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-primary full-width">Masuk</button>
+        <button class="btn btn-secondary full-width">Daftar</button>
+      </div>
+
+      <div class="modal-footer">
+        <button id="close-auth-modal" class="btn-back">← &nbsp;Kembali ke katalog</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
