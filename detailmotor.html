@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Motor — Setiawan Garage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="ai-page">
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="brand" style="text-decoration: none; color: inherit;">
+      <div class="brand-badge italic">SG</div>
+      <span class="brand-name italic">SETIAWAN GARAGE</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link active">Katalog</a>
+      <a href="rekomendasi.html" class="nav-link">Rekomendasi</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="btn btn-secondary open-auth-modal">Masuk</button>
+      <button class="btn btn-primary open-auth-modal">Daftar</button>
+    </div>
+  </header>
+
+  <!-- Konten Utama Detail Motor -->
+  <main class="rec-container">
+    <a href="index.html" class="back-link">← &nbsp;Kembali ke katalog</a>
+
+    <div class="detail-layout">
+      <!-- Kolom Kiri: Gambar Utama Unit -->
+      <div class="detail-media-card">
+        <img id="detail-img" src="assets/nmax.png" alt="Yamaha NMAX 155 ABS" class="detail-img" />
+      </div>
+
+      <!-- Kolom Kanan: Info Harga, Spesifikasi, & Tombol Booking -->
+      <div class="detail-info-col">
+        <div class="rec-badges">
+          <span class="cyan-badge" id="detail-category">MOTOR MATIK</span>
+          <span class="status-pill" id="detail-status">Tersedia</span>
+        </div>
+
+        <h1 class="detail-title" id="detail-name">Yamaha NMAX 155 ABS</h1>
+        <div class="detail-price" id="detail-price">Rp 24.500.000</div>
+
+        <div class="detail-specs-grid">
+          <div class="detail-spec-box">
+            <span class="spec-label">TAHUN</span>
+            <span class="spec-value" id="detail-year">2021</span>
+          </div>
+          <div class="detail-spec-box">
+            <span class="spec-label">ODOMETER</span>
+            <span class="spec-value" id="detail-odometer">12.400 km</span>
+          </div>
+          <div class="detail-spec-box">
+            <span class="spec-label">MESIN</span>
+            <span class="spec-value" id="detail-engine">155 cc</span>
+          </div>
+          <div class="detail-spec-box">
+            <span class="spec-label">TRANSMISI</span>
+            <span class="spec-value" id="detail-transmission">Otomatis</span>
+          </div>
+        </div>
+
+        <div class="detail-cta-group">
+          <button class="btn btn-primary full-width open-auth-modal">Booking unit ini</button>
+          <a href="rekomendasi.html" class="btn btn-secondary" style="text-decoration: none; text-align: center;">Cari unit serupa</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card Deskripsi Unit -->
+    <section class="unit-desc-card">
+      <h2 class="unit-desc-title">Deskripsi unit</h2>
+      <p class="unit-desc-text" id="detail-description">
+        Motor matik 155 cc dengan ABS. Hubungi admin untuk mengecek kondisi unit, kelengkapan dokumen, dan jadwal kunjungan ke showroom.
+      </p>
+    </section>
+  </main>
+
+  <!-- Pop-up Modal Masuk / Daftar -->
+  <div id="auth-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span class="section-tag">BOOKING MOTOR</span>
+        <h3 class="modal-title">Masuk untuk booking</h3>
+        <p class="modal-desc">
+          Masuk atau buat akun untuk booking motor pilihanmu. Kamu tetap bisa lihat katalog dan detail motor tanpa akun.
+        </p>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-primary full-width">Masuk</button>
+        <button class="btn btn-secondary full-width">Daftar</button>
+      </div>
+
+      <div class="modal-footer">
+        <button id="close-auth-modal" class="btn-back">← &nbsp;Kembali ke halaman</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rekomendasi AI — Setiawan Garage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="ai-page">
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="brand" style="text-decoration: none; color: inherit;">
+      <div class="brand-badge italic">SG</div>
+      <span class="brand-name italic">SETIAWAN GARAGE</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link">Katalog</a>
+      <a href="rekomendasi.html" class="nav-link active-cyan">Rekomendasi</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="btn btn-secondary open-auth-modal">Masuk</button>
+      <button class="btn btn-primary open-auth-modal">Daftar</button>
+    </div>
+  </header>
+
+  <!-- Konten Utama Rekomendasi AI -->
+  <main class="rec-container">
+    <a href="index.html" class="back-link">← &nbsp;Kembali ke katalog</a>
+
+    <div class="cyan-badge">✦ &nbsp;SMART RECOMMENDATION</div>
+
+    <h1 class="rec-title">Rekomendasi untukmu</h1>
+
+    <!-- Form / Prompt Kriteria AI -->
+    <div class="prompt-box">
+      <form id="ai-prompt-form" class="prompt-input-row">
+        <input
+          type="text"
+          id="ai-prompt-input"
+          class="prompt-input"
+          value="Budget Rp25 juta, cari motor matik 155 cc untuk harian."
+          placeholder="Contoh: Cari motor sport 250cc di bawah 35 juta..."
+        />
+        <button type="submit" class="btn btn-cyan">Cari unit</button>
+      </form>
+
+      <div class="tag-list" id="ai-tags">
+        <span class="cyan-badge">≤ Rp25 juta</span>
+        <span class="cyan-badge">Matik</span>
+        <span class="cyan-badge">155 cc</span>
+        <span class="cyan-badge">Harian</span>
+        <span class="cyan-badge">Stok tersedia</span>
+      </div>
+    </div>
+
+    <!-- Hasil Rekomendasi Teratas (otomatis terisi oleh js/script.js) -->
+    <div id="rec-results-wrapper" class="rec-results-wrapper"></div>
+
+    <!-- Footer Keterangan Hasil -->
+    <p class="rec-summary" id="rec-summary">
+      1 unit cocok dari 3 unit tersedia. &nbsp;·&nbsp; Ubah kriteria untuk melihat pilihan lain.
+    </p>
+  </main>
+
+  <!-- Pop-up Modal Masuk / Daftar -->
+  <div id="auth-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span class="section-tag">BOOKING MOTOR</span>
+        <h3 class="modal-title">Masuk untuk booking</h3>
+        <p class="modal-desc">
+          Masuk atau buat akun untuk booking motor pilihanmu. Kamu tetap bisa lihat katalog dan detail motor tanpa akun.
+        </p>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-primary full-width">Masuk</button>
+        <button class="btn btn-secondary full-width">Daftar</button>
+      </div>
+
+      <div class="modal-footer">
+        <button id="close-auth-modal" class="btn-back">← &nbsp;Kembali ke halaman</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
